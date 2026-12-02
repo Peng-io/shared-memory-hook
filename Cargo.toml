@@ -1,0 +1,14 @@
+[package]
+name = "shared-memory-hook"
+version = "0.1.0"
+edition = "2024"
+description = "跨 CLI 工具（Antigravity / Claude Code / CodeBuddy / Qoder）共享项目记忆的 SessionStart Hook"
+
+[dependencies]
+serde_json = "1"
+
+[profile.release]
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
